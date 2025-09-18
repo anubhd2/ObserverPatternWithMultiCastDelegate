@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace ObserverPatternDemo
+namespace ObserverPatternDemo 
 {
     // Subject (Publisher)
     public class Thermostat
